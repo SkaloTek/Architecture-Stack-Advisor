@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Stack Advisor"
+  short_description: "Assess architecture and repo structure"
+  default_prompt: "Use $architecture-stack-advisor to assess this project and recommend the safest architecture direction."
